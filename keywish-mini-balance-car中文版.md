@@ -16,8 +16,8 @@
 * Android应用程序控制、重力感应控制 
 
 # 购买链接
-* [Buy on Amazon](https://www.amazon.com/dp/B07GYKMPNS) </br>  
-* [Buy on Aliexpress](https://www.aliexpress.com/store/product/Balance-Cars-for-Arduino-UNO-R3-Super-Starter-Kit-APP-RC-Remote-Control-Ultrasonic-Bluetooth-Module/3269016_32931621415.html)  
+* [在亚马逊购买](https://www.amazon.com/dp/B07GYKMPNS) </br>  
+* [在速卖通购买](https://www.aliexpress.com/store/product/Balance-Cars-for-Arduino-UNO-R3-Super-Starter-Kit-APP-RC-Remote-Control-Ultrasonic-Bluetooth-Module/3269016_32931621415.html)  
 
 # 视频链接
 [元器件介绍](https://www.youtube.com/watch?v=kNJLsK0ktvg)</br>  

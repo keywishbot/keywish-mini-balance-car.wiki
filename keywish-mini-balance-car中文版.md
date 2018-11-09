@@ -20,9 +20,9 @@
 * [在速卖通购买](https://www.aliexpress.com/store/product/Balance-Cars-for-Arduino-UNO-R3-Super-Starter-Kit-APP-RC-Remote-Control-Ultrasonic-Bluetooth-Module/3269016_32931621415.html)  
 
 # 视频链接
-[元器件介绍](https://www.youtube.com/watch?v=kNJLsK0ktvg)</br>  
-[组装演示](https://www.youtube.com/watch?v=GkZ6i4xQ3Gs)</br>  
-[功能演示](https://www.youtube.com/watch?v=o56ZacrzPBY&t=8s)</br>  
+* [元器件介绍](https://www.youtube.com/watch?v=kNJLsK0ktvg)</br>  
+* [组装演示](https://www.youtube.com/watch?v=GkZ6i4xQ3Gs)</br>  
+* [功能演示](https://www.youtube.com/watch?v=o56ZacrzPBY&t=8s)</br>  
 
 # 资料下载方法
 ![](https://github.com/keywish/keywish-mini-balance-car/blob/master/Image.jpg)  

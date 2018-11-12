@@ -28,6 +28,6 @@
 ![](https://github.com/keywish/keywish-mini-balance-car/blob/master/Image.jpg)  
 * 资料下载地址: https://github.com/keywish/keywish-mini-balance-car 
 ### 联系我们
-* 技术支持邮箱: abbott@emakefun.com </br>  
+* 技术支持邮箱: abbott@keywish-robot.com    
 * 售后服务邮箱: cici@keywish-robot.com </br>
 

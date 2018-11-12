@@ -29,5 +29,5 @@
 * The latest information download address: https://github.com/keywish/keywish-mini-balance-car  
 
 # Please Contact Us
-* Technical support email: abbott@emakefun.com </br>  
+* Technical support email: abbott@keywish-robot.com    
 * Sales email: cici@keywish-robot.com </br>
